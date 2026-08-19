@@ -1,0 +1,152 @@
+.dish-item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 24px 0;
+  border-bottom: 1px solid #e2e8f0;
+  gap: 16px;
+}
+
+.veg-border {
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.veg-border.veg {
+  border: 2px solid #16a34a;
+}
+
+.veg-border.non-veg {
+  border: 2px solid #dc2626;
+}
+
+.veg-circle {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.veg-fill {
+  background-color: #16a34a;
+}
+
+.non-veg-fill {
+  background-color: #dc2626;
+}
+
+.dish-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dish-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 6px 0;
+}
+
+.dish-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0 0 8px 0;
+}
+
+.dish-description {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+}
+
+.quantity-controller {
+  display: flex;
+  align-items: center;
+  background-color: #15803d;
+  border-radius: 20px;
+  width: fit-content;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.qty-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 4px 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.quantity {
+  font-size: 15px;
+  font-weight: 600;
+  padding: 0 4px;
+}
+
+.not-available-text {
+  color: #ef4444;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+}
+
+.customizations-text {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 4px 0 0 0;
+}
+
+.dish-calories-container {
+  min-width: 90px;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.calories-text {
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.dish-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .dishes-list {
+    padding: 0 16px;
+  }
+
+  .dish-item {
+    gap: 12px;
+  }
+
+  .dish-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .dish-title {
+    font-size: 16px;
+  }
+
+  .dish-calories-container {
+    display: none;
+  }
+}
